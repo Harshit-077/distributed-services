@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+**/.venv/
+**/__pycache__/
+*.pyc
+
+# Java / Maven
+**/target/
+
+# IDEs
+**/.idea/
+**/.vscode/
+*.iml
